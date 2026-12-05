@@ -1,0 +1,6 @@
+# TEST verzija: pretraživači ne indeksiraju sajt.
+# Kad sajt postane pravi: zameni 'Disallow: /' sa 'Allow: /'.
+User-agent: *
+Disallow: /
+
+Sitemap: https://USERNAME.github.io/studio-ivaneja/sitemap.xml
